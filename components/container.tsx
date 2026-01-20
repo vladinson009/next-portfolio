@@ -13,7 +13,7 @@ export default function Container<T extends ElementType = 'div'>(
   const Component = (as ?? 'div') as ElementType;
 
   return (
-    <Component className={cn('max-w-360 mx-24', className)} {...rest}>
+    <Component className={cn('w-full max-w-360 mx-auto px-6', className)} {...rest}>
       {children}
     </Component>
   );

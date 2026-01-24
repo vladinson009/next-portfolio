@@ -1,4 +1,5 @@
 import AboutMe from '@/components/about-me';
+import Footer from '@/components/footer';
 import HomePage from '@/components/home-page';
 import RecentWorks from '@/components/recent-work';
 
@@ -8,6 +9,7 @@ export default function Home() {
       <HomePage />
       <AboutMe />
       <RecentWorks />
+      <Footer />
     </>
   );
 }

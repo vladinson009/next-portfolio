@@ -63,7 +63,7 @@ export default function RecentWorks() {
       </section>
       <section>
         <div className="mx-24 pb-10">
-          <Container className="flex gap-12 ">
+          <Container className="flex gap-12 justify-between">
             <div className="flex justify-center items-center flex-1 max-w-92 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
               <img className="" src="website_lp.png" alt="Landing Page Group" />
             </div>

@@ -19,22 +19,22 @@ export default function AboutMe() {
       <section>
         <div className="mx-24 pb-18.5">
           <Container>
-            <img className="w-[62px]" src="Vector 70.png" alt="Music note" />
+            <img className="w-15.5" src="Vector 70.png" alt="Music note" />
           </Container>
         </div>
       </section>
       <section className="border-b border-color2">
         <div className="mx-24 pb-10">
           <Container>
-            <div className="flex items-start gap-45">
+            <div className="flex items-start justify-between gap-45">
               {/* //! left section */}
-              <div className="flex flex-col max-w-[389px]">
+              <div className="flex flex-col max-w-97.25">
                 <div className="flex gap-7 items-start">
                   <p className="text-[64px] font-bold whitespace-nowrap">
                     <span>About </span>
                     <span className="text-color3">me</span>
                   </p>
-                  <img className="h-[57px]" src="lightbulb.png" alt="Light bulb" />
+                  <img className="h-14.25" src="lightbulb.png" alt="Light bulb" />
                 </div>
                 <div className="flex flex-col gap-16">
                   <p className="text-[18px]">
@@ -45,14 +45,14 @@ export default function AboutMe() {
                     lobortis.... <span className="font-bold">Read more</span>
                   </p>
                   <img
-                    className="max-w-[113px] max-h-[170px] rotate-163 ml-auto mr-30"
+                    className="max-w-28.25 max-h-42.5 rotate-163 ml-auto mr-30"
                     src="Vector186.png"
                     alt="Vector 186"
                   />
                 </div>
               </div>
               {/* //! right section */}
-              <aside className="relative">
+              <aside className="relative max-w-600">
                 <div className="image1">
                   <img
                     className="w-166 max-w-166 "

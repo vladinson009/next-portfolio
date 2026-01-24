@@ -14,7 +14,7 @@ import Container from './container';
 export default function Footer() {
   return (
     <div
-      className="relative
+      className="relative z-1
     before:absolute
     before:top-0
     before:bottom-0

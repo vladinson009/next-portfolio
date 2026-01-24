@@ -48,7 +48,7 @@ export default function HomePage() {
 
         <div className="mx-24 py-41">
           <Container>
-            <div className="flex gap-12 justify-center items-start">
+            <div className="flex gap-12 justify-between items-start">
               {/* //! left side */}
               <div className="flex items-end gap-3 pt-12">
                 <img className="h-55.25" src="Vector187.png" alt="Vector 187" />

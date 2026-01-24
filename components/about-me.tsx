@@ -17,16 +17,17 @@ export default function AboutMe() {
     py-24"
     >
       <section>
-        <div className="mx-24 pb-18.5">
+        <div className="mx-2 sm:mx-24 pb:2 sm:pb-18.5">
+          {/* mx-2 sm:mx-24 py-2 sm:py-41 */}
           <Container>
             <img className="w-15.5" src="Vector 70.png" alt="Music note" />
           </Container>
         </div>
       </section>
       <section className="border-b border-color2">
-        <div className="mx-24 pb-10">
+        <div className="mx-2 sm:mx-24 pb-2 sm:pb-10">
           <Container>
-            <div className="flex items-start justify-between gap-45">
+            <div className="flex flex-col xl:flex-row items-center xl:items-start justify-between gap-10 sm:gap-45">
               {/* //! left section */}
               <div className="flex flex-col max-w-97.25">
                 <div className="flex gap-7 items-start">
@@ -36,7 +37,7 @@ export default function AboutMe() {
                   </p>
                   <img className="h-14.25" src="lightbulb.png" alt="Light bulb" />
                 </div>
-                <div className="flex flex-col gap-16">
+                <div className="flex flex-col gap-8 sm:gap-16">
                   <p className="text-[18px]">
                     Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
                     vulputate libero et velit interdum, ac aliquet odio mattis. Class
@@ -51,11 +52,11 @@ export default function AboutMe() {
                   />
                 </div>
               </div>
-              {/* //! right section */}
-              <aside className="relative max-w-600">
+              {/* //! right section (bottom) */}
+              <aside className="relative max-w-100 sm:max-w-600">
                 <div className="image1">
                   <img
-                    className="w-166 max-w-166 "
+                    className="sm:w-166 max-w-400 sm:max-w-166 "
                     src="doodle_items.png"
                     alt="Doodle items"
                   />

@@ -18,16 +18,17 @@ export default function RecentWorks() {
   "
     >
       <section className="opacity-100">
-        <div className="mx-24">
+        {/* mx-2 sm:mx-24 py-2 sm:py-41 */}
+        <div className="mx-2 sm:mx-24">
           <Container className="flex flex-col gap-4">
-            <p className="text-[64px] font-bold">
+            <p className="text-4xl sm:text-[64px] font-bold">
               <span>My recent </span>
               <span className="text-color3">works</span>
             </p>
-            <ul className="flex gap-4 font-bold text-shadow-[0_4px_8px_rgba(0,0,0,1)]">
+            <ul className="flex flex-wrap gap-4 font-bold text-shadow-[0_4px_8px_rgba(0,0,0,1)]">
               <li>
                 <a
-                  className="px-8 py-2.5 bg-color3 backdrop-blur-md rounded-full"
+                  className="flex px-8 py-2.5 bg-color3 backdrop-blur-md rounded-full"
                   href="#"
                 >
                   All
@@ -35,7 +36,7 @@ export default function RecentWorks() {
               </li>
               <li>
                 <a
-                  className="px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
+                  className="flex px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
                   href="#"
                 >
                   UI
@@ -43,7 +44,7 @@ export default function RecentWorks() {
               </li>
               <li>
                 <a
-                  className="px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
+                  className="flex px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
                   href="#"
                 >
                   UX
@@ -51,7 +52,7 @@ export default function RecentWorks() {
               </li>
               <li>
                 <a
-                  className="px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
+                  className="flex px-8 py-2.5 bg-color2/50 backdrop-blur-md rounded-full"
                   href="#"
                 >
                   Web Design
@@ -62,16 +63,16 @@ export default function RecentWorks() {
         </div>
       </section>
       <section>
-        <div className="mx-24 pb-10">
-          <Container className="flex gap-12 justify-between">
-            <div className="flex justify-center items-center flex-1 max-w-92 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
-              <img className="" src="website_lp.png" alt="Landing Page Group" />
+        <div className="mx-2 sm:mx-24 pb-10">
+          <Container className="flex flex-wrap gap-12 justify-center xl:justify-between">
+            <div className="flex justify-center items-center xl:flex-1 w-92 min-w-60 py-12  bg-color2/50 backdrop-blur-xs rounded-3xl">
+              <img src="website_lp.png" alt="Landing Page Group" />
             </div>
-            <div className="flex justify-center items-center flex-1 max-w-92 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
-              <img className="" src="Group 33.png" alt="Laptop Group" />
+            <div className="flex justify-center items-center xl:flex-1 w-92 min-w-60 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
+              <img src="Group 33.png" alt="Laptop Group" />
             </div>
-            <div className="flex justify-center items-center flex-1 max-w-92 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
-              <img className="" src="Group 1.png" alt="Phones Group" />
+            <div className="flex justify-center items-center xl:flex-1 w-92 min-w-60 py-12 bg-color2/50 backdrop-blur-xs rounded-3xl">
+              <img src="Group 1.png" alt="Phones Group" />
             </div>
           </Container>
         </div>

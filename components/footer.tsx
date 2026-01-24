@@ -26,18 +26,19 @@ export default function Footer() {
     py-12"
     >
       <section>
-        <div className="mx-24 py-18.5">
+        {/* mx-2 sm:mx-24 py-2 sm:py-41 */}
+        <div className="mx-2 sm:mx-24 py-2 sm:py-18.5">
           <Container>
-            <div className="flex gap-38 items-end justify-between">
+            <div className="flex flex-col xl:flex-row gap-4 sm:gap-38 items-center xl:items-end justify-between">
               {/* //! left section */}
-              <div className="flex flex-col  pb-30">
-                <div className="text-[64px] font-bold">
+              <div className="flex flex-col  sm:pb-30">
+                <div className="text-4xl sm:text-[64px] font-bold">
                   <p>Got a project in</p>
                   <p className="text-color3">mind?</p>
                 </div>
-                <div className="flex gap-10 ml-20 relative">
+                <div className="flex gap-4 sm:gap-10 ml-20 relative">
                   <img
-                    className="relative left-5 top-10 w-full max-w-28.25 h-full max-h-42.5 -rotate-36"
+                    className="relative left-5 top-10 w-full max-w-15 sm:max-w-28.25 h-full max-h-42.5 -rotate-36"
                     src="Vector186.png"
                     alt="Vector 186"
                   />
@@ -47,7 +48,7 @@ export default function Footer() {
                     alt="Group 2372"
                   />
                   <img
-                    className="absolute -bottom-3.5 left-33 max-w-48 min-h-5"
+                    className="absolute -bottom-2.5 sm:-bottom-3.5 left-14 sm:left-33 max-w-48 min-h-5"
                     src="Ellipse 3.png"
                     alt="Ellipse"
                   />
@@ -56,13 +57,13 @@ export default function Footer() {
               {/* //! right section */}
               <aside className="flex flex-col justify-end items-center gap-10 max-w-150">
                 {/* //! top div */}
-                <div className="mr-auto ml-15">
+                <div className="mr-45 sm:mr-auto sm:ml-15">
                   <img src="keyboard.png" alt="Keyboard" />
                 </div>
                 {/* //! middle div */}
                 <div className="max-w-150">
                   <form className="font-bold flex flex-col gap-5" action="">
-                    <div className="flex gap-6 ">
+                    <div className="flex flex-col sm:flex-row gap-6 ">
                       <div className="flex flex-col relative gap-2.5  flex-1 min-w-0">
                         <label htmlFor="name">Your name</label>
                         <input
@@ -100,7 +101,7 @@ export default function Footer() {
                   </form>
                 </div>
                 {/* //! bottom div */}
-                <div className="ml-auto mr-15">
+                <div className="ml-auto mr-15 mb-15 sm:mb-0">
                   <img src="mail.png" alt="Mail" />
                 </div>
               </aside>
@@ -110,11 +111,11 @@ export default function Footer() {
       </section>
 
       <section className="border-t border-color2">
-        <div className="mx-24 pt-25">
+        <div className="mx-2 sm:mx-24 pt-10 sm:pt-25">
           <Container className="flex flex-col gap-14">
             {/* //! top  */}
-            <div className="flex gap-12 align-center justify-center text-[18px]">
-              <p className="flex gap-2.5 items-center">
+            <div className="flex gap-12 align-center justify-center sm:text-[18px]">
+              <p className="flex gap-1 sm:gap-2.5 items-center">
                 <Home />
                 <span>Home</span>
               </p>

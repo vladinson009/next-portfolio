@@ -2,10 +2,12 @@
 
 import { ArrowDown, Download, Menu } from 'lucide-react';
 import Container from './container';
+import Link from 'next/link';
 
 export default function HomePage() {
   return (
     <div
+      id="home-page"
       className="relative
     before:absolute
     before:top-0
@@ -26,13 +28,19 @@ export default function HomePage() {
               <nav>
                 <ul className="flex gap-12 text-[18px]">
                   <li>
-                    <a href="">Home</a>
+                    <Link href="/#home-page" scroll={true}>
+                      Home
+                    </Link>
                   </li>
                   <li>
-                    <a href="">About Me</a>
+                    <Link href="/#about-page" scroll={true}>
+                      About Me
+                    </Link>
                   </li>
                   <li>
-                    <a href="">Contact</a>
+                    <Link href="/#contact-page" scroll={true}>
+                      Contact
+                    </Link>
                   </li>
                 </ul>
               </nav>

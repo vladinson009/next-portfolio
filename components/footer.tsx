@@ -14,6 +14,7 @@ import Container from './container';
 export default function Footer() {
   return (
     <div
+      id="footer"
       className="relative z-1
     before:absolute
     before:top-0
@@ -61,7 +62,7 @@ export default function Footer() {
                   <img src="keyboard.png" alt="Keyboard" />
                 </div>
                 {/* //! middle div */}
-                <div className="max-w-150">
+                <div className="max-w-150" id="contact-page">
                   <form className="font-bold flex flex-col gap-5" action="">
                     <div className="flex flex-col sm:flex-row gap-6 ">
                       <div className="flex flex-col relative gap-2.5  flex-1 min-w-0">
@@ -115,18 +116,18 @@ export default function Footer() {
           <Container className="flex flex-col gap-14">
             {/* //! top  */}
             <div className="flex gap-12 align-center justify-center sm:text-[18px]">
-              <p className="flex gap-1 sm:gap-2.5 items-center">
+              <a href="#home-page" className="flex gap-1 sm:gap-2.5 items-center">
                 <Home />
                 <span>Home</span>
-              </p>
-              <p className="flex gap-2.5 items-center">
+              </a>
+              <a href="#about-page" className="flex gap-2.5 items-center">
                 <UserRound />
                 <span>About me</span>
-              </p>
-              <p className="flex gap-2.5 items-center">
+              </a>
+              <a href="#contact-page" className="flex gap-2.5 items-center">
                 <Phone />
                 <span>Contact</span>
-              </p>
+              </a>
             </div>
             {/* //! middle  */}
             <div>

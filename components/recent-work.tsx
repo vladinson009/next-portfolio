@@ -4,6 +4,7 @@ import Container from './container';
 export default function RecentWorks() {
   return (
     <div
+      id="recent-work"
       className="
     relative
     before:absolute

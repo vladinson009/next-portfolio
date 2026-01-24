@@ -5,6 +5,7 @@ import Container from './container';
 export default function AboutMe() {
   return (
     <div
+      id="about-page"
       className="relative
     before:absolute
     before:top-0
